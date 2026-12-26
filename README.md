@@ -48,9 +48,7 @@ Student risk prediction (High / Medium / Low) with Random Forest<br><br>
 </td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/umamaheswarim-05/Codesense-Frontend"><b>View Code →</b></a></td>
-<td align="center"><a href="https://github.com/umamaheswarim-05/Codesense-Backend"><b>View Code →</b></a></td>
-<td align="center"><a href="https://github.com/umamaheswarim-05/Codesense-ML"><b>View Code →</b></a></td>
+<td colspan="3" align="center"><a href="https://github.com/umamaheswarim-05/REPO-NAME"><b>View CodeSense Code →</b></a></td>
 </tr>
 </table>
 
