@@ -1,59 +1,66 @@
-<h1 align="center">Hi, I'm UmaMaheswari M 👋</h1>
-<h3 align="center">M.Sc. Data Analytics Student | Aspiring Data Analyst</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=UmaMaheswari%20M&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20Machine%20Learning&descAlignY=60&animation=fadeIn" />
 
 <p align="center">
-  <a href="https://linkedin.com/in/umamaheswarim1005"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=M.Sc.+Data+Analytics+Student;Power+BI+%7C+SQL+%7C+Python+%7C+R;Turning+raw+data+into+insights" alt="Typing intro" />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/umamaheswarim1005"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:umamaheswari101406@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
-
-## 👩‍💻 About Me
+## ✨ About Me
 - 🎓 M.Sc. Data Analytics, Bharathiar University (2025 – 2027)
-- 📊 Hands-on experience in Power BI, SQL, Python and R through internships and projects
-- 🤖 I apply Machine Learning to build predictive models
+- 💼 Internships in Data Analytics, Power BI and IoT
 - 🎯 Looking for a **Data Analyst** role
 
 ## 🛠️ Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,r,java,js,react,nodejs,fastapi,postgres,mysql,sklearn" alt="Tech stack" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI">
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge" alt="Tableau">
+  <img src="https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge" alt="Excel">
+</p>
 
-**Languages & Databases**
+## 🚀 Flagship Project: CodeSense
+**Code Execution & Learning Analytics Platform.** Students run code, educators track progress.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<table>
+<tr>
+<th width="33%">🎨 Frontend</th>
+<th width="33%">⚙️ Backend</th>
+<th width="33%">🤖 Machine Learning</th>
+</tr>
+<tr>
+<td valign="top">
+Dashboards for Educator, Student and Developer with donut charts<br><br>
+<b>React</b>
+</td>
+<td valign="top">
+JWT login, role-based access, Judge0 code execution and unit tests<br><br>
+<b>Node.js · PostgreSQL</b>
+</td>
+<td valign="top">
+Student risk prediction (High / Medium / Low) with Random Forest<br><br>
+<b>Python · FastAPI · scikit-learn</b>
+</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/umamaheswarim-05/Codesense-Frontend"><b>View Code →</b></a></td>
+<td align="center"><a href="https://github.com/umamaheswarim-05/Codesense-Backend"><b>View Code →</b></a></td>
+<td align="center"><a href="https://github.com/umamaheswarim-05/Codesense-ML"><b>View Code →</b></a></td>
+</tr>
+</table>
 
-**Data & Machine Learning**
+> 📈 Model tuning raised accuracy from **80.5% to 83.0%** (1,000-student augmented dataset)
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logoColor=white)
-![Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-**Web**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-## 🚀 Featured Projects
-
-### 💡 CodeSense: Code Execution & Learning Analytics Platform
-Students run code and educators track their progress, with role-based dashboards.
-- Random Forest model classifies student risk as High, Medium or Low
-- Tuning raised accuracy from 80.5% to 83.0% (1,000-student augmented dataset)
-- **Stack:** React, Node.js, PostgreSQL, FastAPI, scikit-learn, Judge0 API
-- 🔗 [Frontend](https://github.com/umamaheswarim-05/Codesense-Frontend) · [Backend](https://github.com/umamaheswarim-05/Codesense-Backend) · [ML](https://github.com/umamaheswarim-05/Codesense-ML)
-
-### 🌫️ Air Quality (PM10) Prediction
-Regression, classification and clustering models on an India air-quality dataset.
-
-### 🕵️ Deep Fake Face Detection
-Machine learning and computer vision to identify manipulated faces in images and videos.
+## 🔬 More Projects
+| Project | What it does |
+|---|---|
+| 🌫️ **Air Quality (PM10) Prediction** | Regression, classification and clustering on India air-quality data |
+| 🕵️ **Deep Fake Face Detection** | Detects manipulated faces using ML and computer vision |
 
 ## 💼 Experience
 | Role | Company | When |
@@ -67,3 +74,5 @@ Machine learning and computer vision to identify manipulated faces in images and
 - Data Analytics with Python (NPTEL)
 - SQL for Data Analytics Certification
 - Smart India Hackathon 2026 participant: LandGuard AI (Team ZENTRA FLUX)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
